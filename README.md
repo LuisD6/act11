@@ -93,4 +93,4 @@ npm run build
 
 La aplicación ha sido configurada y está lista para ser desplegada en plataformas de hosting estático (como Vercel, Netlify o GitHub Pages).
 
-- **URL Pública del CRUD:** *(Insertar enlace aquí una vez desplegado)*
+- **URL Pública del CRUD:** [https://act11-dun.vercel.app](https://act11-dun.vercel.app)
